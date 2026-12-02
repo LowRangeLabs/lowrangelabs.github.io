@@ -1,8 +1,8 @@
 Object.assign(LRL_I18N.ro, {
   "outroads.meta.title": "Outroads — Explore beyond the road",
   "outroads.nav.home": "LowRange Labs", "outroads.nav.features": "Funcții", "outroads.nav.about": "Despre aplicație",
-  "outroads.eyebrow": "O aplicație LowRange Labs", "outroads.hero.text": "Outroads te ajută să explorezi mai departe, cu hărți detaliate, trasee GPX, înregistrarea ieșirilor și informații utile pe hartă — toate într-un singur loc.", "outroads.availability": "Disponibilă pe Android · iOS în curând", "outroads.availability.android": "Android", "outroads.availability.ios": "iOS în curând",
-  "outroads.android.aria": "Descarcă Outroads pentru Android", "outroads.ios.aria": "Outroads pentru iOS, disponibilă în curând", "outroads.ios.soon": "În curând",
+  "outroads.eyebrow": "O aplicație LowRange Labs", "outroads.hero.text": "Outroads te ajută să explorezi mai departe, cu hărți detaliate, trasee GPX, înregistrarea ieșirilor și informații utile pe hartă — toate într-un singur loc.", "outroads.availability": "Disponibilă pe Android și iOS", "outroads.availability.android": "Android", "outroads.availability.ios": "iOS",
+  "outroads.android.aria": "Descarcă Outroads pentru Android", "outroads.ios.aria": "Descarcă Outroads pentru iOS",
   "outroads.intro.eyebrow": "Despre aplicație", "outroads.intro.title": "Explorează dincolo de drumurile obișnuite.", "outroads.intro.text": "Outroads este o aplicație simplă de hărți pentru explorarea dincolo de drumurile obișnuite.<br><br>Folosește hărți detaliate, importă trasee GPX, înregistrează-ți ieșirile și accesează informații utile pe hartă, fie că explorezi cu mașina, bicicleta sau pe jos.<br><br>Fie că mergi la munte, urmezi drumuri forestiere sau planifici un weekend în natură, Outroads păstrează instrumentele de care ai nevoie într-un singur loc.<br><br>Outroads este concepută să rămână simplă: harta rămâne în centru, iar instrumentele de care ai nevoie sunt mereu aproape. Explorează responsabil și verifică regulile locale înainte de a intra în zone cu acces restricționat.",
   "outroads.features.eyebrow": "Ce poți face", "outroads.features.title": "Pregătit pentru traseu.",
   "outroads.styles.title": "Stiluri de hartă", "outroads.styles.text": "Alege harta potrivită: outdoor, topografică, satelit și altele.",
@@ -20,14 +20,14 @@ Object.assign(LRL_I18N.ro, {
   "outroads.feature.trail.title": "Concepută pentru traseu", "outroads.feature.trail.text": "Ține harta, orientarea și înregistrarea ieșirii aproape, într-o singură aplicație.",
   "outroads.feature.places.title": "Salvează locurile preferate", "outroads.feature.places.text": "Marchează puncte de belvedere, campinguri și alte locuri pe care vrei să le regăsești.",
   "outroads.feature.record.title": "Înregistrează și distribuie", "outroads.feature.record.text": "Înregistrează ieșirea, revizuiește detaliile traseului și distribuie aventura.",
-  "outroads.closing.title": "Explorează mai departe.", "outroads.closing.text": "Disponibilă acum pe Android. iOS urmează în curând.", "outroads.closing.cta": "Înapoi la proiectele LowRange Labs"
+  "outroads.closing.title": "Explorează mai departe.", "outroads.closing.text": "Disponibilă acum pe Android și iOS.", "outroads.closing.cta": "Înapoi la proiectele LowRange Labs"
 });
 Object.assign(LRL_I18N.en, {
   "outroads.meta.title": "Outroads — Explore beyond the road",
   "outroads.footer.terms": "Terms and Conditions",
   "outroads.nav.home": "LowRange Labs", "outroads.nav.features": "Features", "outroads.nav.about": "About the app",
-  "outroads.eyebrow": "A LowRange Labs app", "outroads.hero.text": "Outroads helps you explore farther with detailed maps, GPX routes, trip recording and useful map layers — all in one place.", "outroads.availability": "Available on Android · iOS coming soon", "outroads.availability.android": "Android", "outroads.availability.ios": "iOS coming soon",
-  "outroads.android.aria": "Download Outroads for Android", "outroads.ios.aria": "Outroads for iOS, coming soon", "outroads.ios.soon": "Coming soon",
+  "outroads.eyebrow": "A LowRange Labs app", "outroads.hero.text": "Outroads helps you explore farther with detailed maps, GPX routes, trip recording and useful map layers — all in one place.", "outroads.availability": "Available on Android and iOS", "outroads.availability.android": "Android", "outroads.availability.ios": "iOS",
+  "outroads.android.aria": "Download Outroads for Android", "outroads.ios.aria": "Download Outroads for iOS",
   "outroads.intro.eyebrow": "About the app", "outroads.intro.title": "Explore beyond the usual roads.", "outroads.intro.text": "Outroads is a simple outdoor mapping app built for exploring beyond the usual roads.<br><br>Use detailed maps, import GPX routes, record your trips and access useful map information while exploring by car, bike or on foot.<br><br>Whether you're heading into the mountains, following forest roads or planning a weekend outdoors, Outroads keeps the tools you need in one place.<br><br>Outroads is designed to stay simple: the map remains at the center, while the tools you need are always close by. Explore responsibly and check local access rules before entering restricted areas.",
   "outroads.features.eyebrow": "What you can do", "outroads.features.title": "Built for the trail.",
   "outroads.styles.title": "Map styles", "outroads.styles.text": "Choose the right view: outdoor, topographic, satellite and more.",
@@ -45,7 +45,7 @@ Object.assign(LRL_I18N.en, {
   "outroads.feature.trail.title": "Built for the trail", "outroads.feature.trail.text": "Keep maps, orientation and trip recording close together in one app.",
   "outroads.feature.places.title": "Save favorite places", "outroads.feature.places.text": "Mark viewpoints, campsites and other places you want to find again.",
   "outroads.feature.record.title": "Record and share", "outroads.feature.record.text": "Record your trip, review route details and share the adventure.",
-  "outroads.closing.title": "Explore farther.", "outroads.closing.text": "Available now on Android. iOS is coming soon.", "outroads.closing.cta": "Back to LowRange Labs projects"
+  "outroads.closing.title": "Explore farther.", "outroads.closing.text": "Available now on Android and iOS.", "outroads.closing.cta": "Back to LowRange Labs projects"
 });
 
 document.addEventListener("DOMContentLoaded", () => {
