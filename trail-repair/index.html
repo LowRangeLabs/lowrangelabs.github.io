@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trail Repair — LowRange Labs</title>
+<meta name="description" content="Inspect, repair, edit and convert GPS trail files locally on your device. Coming soon for iOS and Android.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trail Repair">
+<meta property="og:description" content="Prepare GPS trail files for your next adventure.">
+<meta property="og:url" content="https://lowrangelabs.github.io/trail-repair/">
+<link rel="canonical" href="https://lowrangelabs.github.io/trail-repair/">
+<meta property="og:image" content="https://lowrangelabs.github.io/assets/img/og-image.jpg">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.trail-repair-hero { position:relative; z-index:1; padding:150px 0 96px; overflow:hidden; }
+.trail-repair-hero::before { content:""; position:absolute; width:560px; height:560px; right:4%; top:5%; border-radius:50%; background:radial-gradient(circle, rgba(212,163,115,.16), rgba(212,163,115,0) 68%); pointer-events:none; }
+.trail-repair-hero-grid { display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:64px; }
+.trail-repair-hero h1 { max-width:18ch; font-size:clamp(2.6rem,5vw,4.6rem); line-height:.98; letter-spacing:-.065em; margin:0 0 24px; }
+.trail-repair-hero .lede { max-width:54ch; color:var(--text-muted); font-size:1.1rem; }
+.trail-repair-art { min-height:340px; display:grid; place-items:center; position:relative; }
+.trail-repair-art-card { width:min(340px,78vw); aspect-ratio:1; border:1px solid rgba(212,163,115,.35); border-radius:32px; background:linear-gradient(145deg,rgba(212,163,115,.16),rgba(22,27,34,.86)); box-shadow:0 28px 90px rgba(0,0,0,.32); display:grid; place-items:center; transform:rotate(3deg); }
+.trail-repair-art-card svg { width:44%; color:var(--accent-2); }
+.trail-repair-points { position:relative; z-index:1; padding:70px 0 100px; border-top:1px solid var(--border); }
+.trail-repair-points-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.trail-repair-point { padding:26px; border:1px solid var(--border); border-radius:16px; background:rgba(255,255,255,.025); }
+.trail-repair-point h2 { font-size:1.3rem; margin-top:0; }
+.trail-repair-point p { color:var(--text-muted); margin-bottom:0; }
+.trail-repair-cta { position:relative; z-index:1; padding:84px 0; text-align:center; border-top:1px solid var(--border); }
+.trail-repair-cta h2 { font-size:clamp(2rem,5vw,3.8rem); margin:0 auto 16px; }
+.trail-repair-cta p { color:var(--text-muted); }
+.site-footer .footer-legal { flex-wrap:wrap; justify-content:center; gap:12px; font-size:14px; }
+.site-footer .copyright { flex-basis:100%; text-align:center; }
+.trail-repair-card-media svg { width:76px; height:76px; color:var(--accent-2); }
+@media(max-width:760px){.trail-repair-hero{padding:130px 0 60px}.trail-repair-hero-grid{grid-template-columns:1fr;gap:14px}.trail-repair-art{min-height:260px}.trail-repair-points-grid{grid-template-columns:1fr}.trail-repair-hero h1{font-size:clamp(2rem,8.5vw,3rem)}}
+</style>
+</head>
+<body>
+<div class="topo-overlay" aria-hidden="true"></div><div class="grid-overlay" aria-hidden="true"></div>
+<header class="site-header"><div class="container header-inner"><a href="../index.html#top" class="brand"><img src="../assets/img/brand-mark.png" alt="" width="44" height="44" class="brand-mark"><img src="../assets/img/brand-wordmark.png" alt="LowRange Labs" class="brand-wordmark"></a><nav class="main-nav" id="main-nav"><a href="../index.html#top" data-i18n="nav.home">Acasă</a><a href="../index.html#about" data-i18n="nav.about">Despre noi</a><a href="../index.html#portfolio" data-i18n="nav.portfolio">Portofoliu</a><a href="../index.html#services" data-i18n="nav.services">Servicii</a><a href="../index.html#contact" data-i18n="nav.contact">Contact</a></nav><div class="header-actions"><div class="lang-toggle" role="group" aria-label="Language switch"><button type="button" data-lang="ro" class="lang-btn is-active">RO</button><button type="button" data-lang="en" class="lang-btn">EN</button></div><button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button></div></div></header>
+<main>
+  <section class="trail-repair-hero"><div class="container trail-repair-hero-grid"><div><p class="eyebrow" data-i18n="tr.eyebrow">Fișiere GPS, pregătite pentru următorul drum</p><h1 data-i18n="tr.title">Trail Repair</h1><p class="lede" data-i18n="tr.subtitle">Pregătește, repară și convertește fișierele cu trasee GPS. Inspectează traseul pe hartă, ajustează punctele și salvează rezultatul pentru aplicația sau dispozitivul tău.</p><p class="card-status" data-i18n="tr.platforms">În curând pentru iOS și Android</p></div><div class="trail-repair-art" aria-hidden="true"><div class="trail-repair-art-card"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3"><path d="M25 92c65 0-5-64 55-64M25 92l-7-10m7 10 8-10" stroke-linecap="round"/><circle cx="80" cy="28" r="9"/><circle cx="54" cy="59" r="5"/></svg></div></div></div></section>
+  <section class="trail-repair-points"><div class="container"><p class="eyebrow" data-i18n="tr.eyebrow2">Importă. Verifică. Repară.</p><div class="trail-repair-points-grid"><article class="trail-repair-point"><h2 data-i18n="tr.point1.title">Repară și combină</h2><p data-i18n="tr.point1.text">Combină documente, elimină coordonate invalide și puncte duplicate, inversează direcția, simplifică geometria sau exportă un singur segment.</p></article><article class="trail-repair-point"><h2 data-i18n="tr.point2.title">Editează punctele</h2><p data-i18n="tr.point2.text">Mută puncte pe hartă sau introdu coordonate și anulează mutările în sesiunea curentă. Poți elimina timpii și altitudinile. Mutarea unui punct elimină altitudinea sa veche.</p></article><article class="trail-repair-point"><h2 data-i18n="tr.point3.title">Procesare locală</h2><p data-i18n="tr.point3.text">Fișierele sunt procesate pe dispozitiv, fără cont, reclame sau SDK-uri dedicate de analytics și urmărire. Harta și funcțiile online folosesc servicii externe.</p></article></div></div></section>
+<section class="trail-repair-points"><div class="container"><h2 data-i18n="tr.specs.title">Formate și limite</h2><div class="trail-repair-points-grid"><article class="trail-repair-point"><h3 data-i18n="tr.specs.platforms.title">Import și export</h3><p data-i18n="tr.specs.platforms.text">Importă GPX, KML, KMZ, GeoJSON, CSV, TSV, TCX și FIT Activity/Course. Exportă în aceleași formate, cu excepția FIT. Pentru Android, iPhone și iPad.</p></article><article class="trail-repair-point"><h3 data-i18n="tr.specs.formats.title">Până la 8 fișiere</h3><p data-i18n="tr.specs.formats.text">Maximum 8 MiB în total și 250.000 de coordonate. KMZ: maximum 256 de intrări și 32 MiB dezarhivat. Previzualizarea poate eșantiona 4.000 de poziții; exportul folosește geometria completă acceptată.</p></article><article class="trail-repair-point"><h3 data-i18n="tr.specs.export.title">Verifică înainte de salvare</h3><p data-i18n="tr.specs.export.text">Conversia poate pierde informații specifice formatului. Aplicația raportează pierderile cunoscute și poate cere acceptarea lor. Alege alt nume sau altă destinație ca să păstrezi originalul.</p></article></div></div></section>
+<section class="trail-repair-points"><div class="container"><h2 data-i18n="tr.online.title">Hartă și linkuri</h2><div class="trail-repair-points-grid"><article class="trail-repair-point"><h3 data-i18n="tr.online.map.title">Vezi traseul pe hartă</h3><p data-i18n="tr.online.map.text">Harta OpenFreeMap necesită internet. Furnizorul primește adresa IP și solicitări care pot dezvălui zona vizualizată; geometria traseului este suprapusă local. Nu există descărcare de hărți offline.</p></article><article class="trail-repair-point"><h3 data-i18n="tr.online.links.title">Importă opriri din Google Maps</h3><p data-i18n="tr.online.links.text">Anumite linkuri Google Maps pot furniza puncte sau opriri ordonate, fără a reproduce traseul exact. Linkurile complete acceptate sunt interpretate local; extinderea celor scurte contactează Google. Pentru Komoot, Strava, AllTrails și Wikiloc, importă un fișier exportat.</p></article><article class="trail-repair-point"><h3 data-i18n="tr.online.route.title">Recalculare opțională</h3><p data-i18n="tr.online.route.text">Poți introduce un server HTTPS compatibil OSRM. Recalcularea trimite coordonatele opririlor confirmate către acel server, în URL; ele pot apărea în jurnalele operatorului. Se aplică regulile și eventualele costuri ale operatorului.</p></article></div></div></section><section class="trail-repair-points"><div class="container"><h2 data-i18n="tr.limits.title">Verifică traseul înainte de plecare</h2><p data-i18n="tr.limits.text">Trail Repair nu oferă navigație ghidată, înregistrare GPS în timp real, servicii de urgență sau verificarea siguranței și accesibilității. Distanța este o estimare orizontală între punctele consecutive din segmente. Un export reușit nu confirmă condițiile din teren.</p></div></section>
+  <section class="trail-repair-cta"><div class="container"><h2 data-i18n="tr.cta.title">O singură achiziție. Toate funcțiile.</h2><p data-i18n="tr.cta.text">Plătești o singură dată la descărcare, fără abonament sau reclame. Prețul și disponibilitatea vor fi afișate în magazine.</p><p class="card-status" data-i18n="tr.platforms">În curând pentru iOS și Android</p></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><a href="../index.html" class="brand"><img src="../assets/img/brand-mark.png" alt="" width="36" height="36" class="brand-mark"><img src="../assets/img/brand-wordmark.png" alt="LowRange Labs" class="brand-wordmark"></a></div><div class="footer-legal"><p class="copyright">© 2026 LowRange Labs. All rights reserved.</p><span>·</span><a href="../terms-trail-repair.html" data-i18n="tr.footer.terms">Termeni și condiții</a><span>·</span><a href="../privacy.html#trail-repair" data-i18n="tr.footer.privacy">Politica de confidențialitate</a><span>·</span><a href="mailto:lowrangelabs@gmail.com" data-i18n="tr.footer.contact">Contact</a></div></div></footer>
+<script src="../js/i18n.js"></script><script src="../js/trail-repair-i18n.js"></script><script src="../js/main.js"></script>
+</body>
+</html>

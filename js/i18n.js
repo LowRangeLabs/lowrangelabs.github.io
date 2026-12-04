@@ -1,5 +1,10 @@
 const LRL_I18N = {
   "ro": {
+    "trail-repair.desc": "Pregătește, repară și convertește fișierele cu trasee GPS, direct pe dispozitiv.",
+    "trail-repair.status": "În curând pentru iOS și Android",
+    "trail-repair.tag": "Fișiere de traseu",
+    "trail-repair.page_link": "Descoperă Trail Repair →",
+
     "contact.name": "Nume",
     "contact.email": "Email",
     "contact.message": "Cu ce te putem ajuta?",
@@ -64,6 +69,11 @@ const LRL_I18N = {
     "service4.desc": "Te ajutăm să înțelegi ce poți face cu AI în afacerea ta, să alegi instrumentele potrivite și să le testezi pe sarcini concrete. Discutăm deschis despre beneficii, costuri și limite, ca să știi de unde să începi."
   },
   "en": {
+    "trail-repair.desc": "Prepare, repair and convert GPS trail files, right on your device.",
+    "trail-repair.status": "Coming soon for iOS and Android",
+    "trail-repair.tag": "Trail files",
+    "trail-repair.page_link": "Discover Trail Repair →",
+
     "contact.name": "Name",
     "contact.email": "Email",
     "contact.message": "How can we help?",
