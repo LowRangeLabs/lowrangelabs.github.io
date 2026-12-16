@@ -1,4 +1,5 @@
 Object.assign(LRL_I18N.ro, {
+  "outroads.instagram": "Urmărește Outroads pe Instagram",
   "outroads.meta.title": "Outroads — Explore beyond the road",
   "outroads.nav.home": "LowRange Labs", "outroads.nav.features": "Funcții", "outroads.nav.about": "Despre aplicație",
   "outroads.eyebrow": "O aplicație LowRange Labs", "outroads.hero.text": "Outroads te ajută să explorezi mai departe, cu hărți detaliate, trasee GPX, înregistrarea ieșirilor și informații utile pe hartă — toate într-un singur loc.", "outroads.availability": "Disponibilă pe Android și iOS", "outroads.availability.android": "Android", "outroads.availability.ios": "iOS",
@@ -23,6 +24,7 @@ Object.assign(LRL_I18N.ro, {
   "outroads.closing.title": "Explorează mai departe.", "outroads.closing.text": "Disponibilă acum pe Android și iOS.", "outroads.closing.cta": "Înapoi la proiectele LowRange Labs"
 });
 Object.assign(LRL_I18N.en, {
+  "outroads.instagram": "Follow Outroads on Instagram",
   "outroads.meta.title": "Outroads — Explore beyond the road",
   "outroads.footer.terms": "Terms and Conditions",
   "outroads.nav.home": "LowRange Labs", "outroads.nav.features": "Features", "outroads.nav.about": "About the app",
