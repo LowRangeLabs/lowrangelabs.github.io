@@ -2,8 +2,8 @@ const TRAIL_REPAIR_I18N = {
   "ro": {
     "tr.eyebrow": "Fișiere GPS, pregătite pentru următorul drum",
     "tr.title": "Trail Repair",
-    "tr.subtitle": "Pregătește, repară și convertește fișierele cu trasee GPS. Inspectează traseul pe hartă, ajustează punctele și salvează rezultatul pentru aplicația sau dispozitivul tău.",
-    "tr.platforms": "În curând pentru iOS și Android",
+    "tr.subtitle": "Editează trasee, repară fișiere GPS și pregătește următoarea ieșire. Mută puncte, împarte traseul în etape, combină fișiere și verifică modificările înainte de a salva o copie.",
+    "tr.platforms": "Disponibilă pe iOS · Android în curând",
     "tr.eyebrow2": "Importă. Verifică. Repară.",
     "tr.point1.title": "Repară și combină",
     "tr.point1.text": "Combină documente, elimină coordonate invalide și puncte duplicate, inversează direcția, simplifică geometria sau exportă un singur segment.",
@@ -19,7 +19,7 @@ const TRAIL_REPAIR_I18N = {
     "tr.specs.export.title": "Verifică înainte de salvare",
     "tr.specs.export.text": "Conversia poate pierde informații specifice formatului. Aplicația raportează pierderile cunoscute și poate cere acceptarea lor. Alege alt nume sau altă destinație ca să păstrezi originalul.",
     "tr.cta.title": "O singură achiziție. Toate funcțiile.",
-    "tr.cta.text": "Plătești o singură dată la descărcare, fără abonament sau reclame. Prețul și disponibilitatea vor fi afișate în magazine.",
+    "tr.cta.text": "O singură achiziție, cu toate funcțiile incluse. Fără abonament, cont sau reclame. Prețul este afișat în App Store.",
     "tr.footer.terms": "Termeni și condiții",
     "tr.footer.privacy": "Politica de confidențialitate",
     "tr.footer.contact": "Contact",
@@ -43,13 +43,15 @@ const TRAIL_REPAIR_I18N = {
     "tr.recovery.text": "Trail Repair păstrează pe dispozitiv copii locale ale surselor importate, modificările și istoricul Undo/Redo pentru recuperarea ultimei sesiuni după repornire. Sesiunea recuperabilă este exclusă din backupurile automate ale sistemului. Start over șterge această sesiune și modificările nesalvate, fără a șterge fișierele exportate.",
     "tr.online.terrain.title": "Completează altitudinile",
     "tr.online.terrain.text": "Doar la cererea ta, aplicația solicită date de teren Mapterhorn pentru zonele relevante. Furnizorul primește zonele solicitate și informațiile de conexiune, inclusiv IP-ul; documentul complet nu este încărcat ca fișier. Altitudinile sunt estimări care pot fi inexacte sau indisponibile și pot fi verificate înainte de aplicare.",
-    "tr.online.terrain.sources": "Mapterhorn: surse și licențe"
+    "tr.online.terrain.sources": "Mapterhorn: surse și licențe",
+    "tr.compatibility": "Pentru iPhone și iPad cu iOS/iPadOS 17 sau mai nou. Interfața aplicației este în engleză.",
+    "tr.ios.aria": "Descarcă Trail Repair din App Store"
   },
   "en": {
     "tr.eyebrow": "GPS files, ready for the next trail",
     "tr.title": "Trail Repair",
-    "tr.subtitle": "Prepare, repair and convert GPS trail files. Inspect the trail on a map, adjust points and save the result for your app or device.",
-    "tr.platforms": "Coming soon for iOS and Android",
+    "tr.subtitle": "Edit trails, repair GPS files and prepare your next outing. Move points, split a trail into stages, combine files and review your changes before saving a copy.",
+    "tr.platforms": "Available on iOS · Android coming soon",
     "tr.eyebrow2": "Import. Inspect. Repair.",
     "tr.point1.title": "Repair and combine",
     "tr.point1.text": "Combine documents, remove invalid coordinates and duplicate points, reverse direction, simplify geometry or export a single segment.",
@@ -65,7 +67,7 @@ const TRAIL_REPAIR_I18N = {
     "tr.specs.export.title": "Review before saving",
     "tr.specs.export.text": "Conversion may lose format-specific information. The app reports known losses and may ask you to accept them. Choose a different name or destination to preserve the original.",
     "tr.cta.title": "One purchase. Every feature.",
-    "tr.cta.text": "Pay once when you download, without subscriptions or ads. Price and availability will be shown in the stores.",
+    "tr.cta.text": "One purchase with every feature included. No subscription, account or ads. See the price in the App Store.",
     "tr.footer.terms": "Terms and Conditions",
     "tr.footer.privacy": "Privacy Policy",
     "tr.footer.contact": "Contact",
@@ -89,7 +91,9 @@ const TRAIL_REPAIR_I18N = {
     "tr.recovery.text": "Trail Repair keeps local copies of imported sources, edits and Undo/Redo history on your device to recover the last session after restart. Recoverable session storage is excluded from automatic system backups. Start over deletes that session and unsaved changes without deleting exported files.",
     "tr.online.terrain.title": "Complete elevations",
     "tr.online.terrain.text": "Only when you request it, the app fetches Mapterhorn terrain data for relevant areas. The provider receives requested areas and connection information, including your IP; the full document is not uploaded as a file. Elevations are estimates that may be inaccurate or unavailable and can be reviewed before applying.",
-    "tr.online.terrain.sources": "Mapterhorn: sources and licences"
+    "tr.online.terrain.sources": "Mapterhorn: sources and licences",
+    "tr.compatibility": "For iPhone and iPad with iOS/iPadOS 17 or later. The app interface is in English.",
+    "tr.ios.aria": "Download Trail Repair on the App Store"
   }
 };
 for (const lang of ["ro", "en"]) {

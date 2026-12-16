@@ -1,7 +1,7 @@
 const LRL_I18N = {
   "ro": {
     "trail-repair.desc": "Pregătește, repară și convertește fișierele cu trasee GPS, direct pe dispozitiv.",
-    "trail-repair.status": "În curând pentru iOS și Android",
+    "trail-repair.status": "Disponibilă pe iOS · Android în curând",
     "trail-repair.tag": "Fișiere de traseu",
     "trail-repair.page_link": "Descoperă Trail Repair →",
 
@@ -70,7 +70,7 @@ const LRL_I18N = {
   },
   "en": {
     "trail-repair.desc": "Prepare, repair and convert GPS trail files, right on your device.",
-    "trail-repair.status": "Coming soon for iOS and Android",
+    "trail-repair.status": "Available on iOS · Android coming soon",
     "trail-repair.tag": "Trail files",
     "trail-repair.page_link": "Discover Trail Repair →",
 

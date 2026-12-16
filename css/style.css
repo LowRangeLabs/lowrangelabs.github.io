@@ -355,6 +355,21 @@ a { color: inherit; text-decoration: none; }
   object-fit: cover;
 }
 
+
+.trail-repair-card-media {
+  display: grid;
+  place-items: center;
+  background: #003e20;
+}
+
+.card-media.trail-repair-card-media img {
+  width: clamp(112px, 48%, 180px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 22%;
+}
+
 .rest-card-media {
   position: relative;
   display: grid;
